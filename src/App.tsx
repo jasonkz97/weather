@@ -639,33 +639,33 @@ export default function App() {
       <div className="max-w-6xl mx-auto w-full bg-white border-[8px] md:border-[12px] border-[#1A1A1A] shadow-[8px_8px_0px_0px_#1A1A1A] flex flex-col overflow-hidden rounded-none">
         
         {/* HEADER SECTION */}
-        <header className="border-b-4 border-[#1A1A1A] bg-white p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <header className="border-b-4 border-[#1E40AF] bg-[#2563EB] p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="w-10 h-10 bg-[#1A1A1A] flex items-center justify-center border-2 border-[#1A1A1A] shrink-0">
-              <div className="w-4 h-4 rounded-full border-2 border-white bg-transparent"></div>
+            <div className="w-10 h-10 bg-white flex items-center justify-center border-2 border-[#1E40AF] shrink-0">
+              <div className="w-4 h-4 rounded-full border-2 border-[#2563EB] bg-transparent"></div>
             </div>
             <div>
-              <h1 id="app-title" className="text-2xl md:text-3xl font-black tracking-tighter uppercase leading-none">
+              <h1 id="app-title" className="text-2xl md:text-3xl font-black tracking-tighter uppercase leading-none text-white">
                 Malaysia Weather Watch
               </h1>
-              <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mt-1">
+              <p className="text-xs font-bold uppercase tracking-widest text-blue-100 mt-1">
                 National Meteorological Warning Network
               </p>
             </div>
           </div>
           
-          <div className="flex border-4 border-[#1A1A1A] bg-white overflow-hidden shrink-0">
+          <div className="flex border-4 border-white bg-[#1E40AF] overflow-hidden shrink-0">
             <button 
               id="unit-btn-c"
               onClick={() => setTempUnit('C')}
-              className={`px-4 py-2 font-black transition-colors text-sm ${tempUnit === 'C' ? 'bg-[#1A1A1A] text-white' : 'bg-white text-[#1A1A1A] hover:bg-gray-100'}`}
+              className={`px-4 py-2 font-black transition-colors text-sm ${tempUnit === 'C' ? 'bg-white text-[#2563EB]' : 'bg-[#1E40AF] text-white hover:bg-[#1E3A8A]'}`}
             >
               °C
             </button>
             <button 
               id="unit-btn-f"
               onClick={() => setTempUnit('F')}
-              className={`px-4 py-2 font-black border-l-4 border-[#1A1A1A] transition-colors text-sm ${tempUnit === 'F' ? 'bg-[#1A1A1A] text-white' : 'bg-white text-[#1A1A1A] hover:bg-gray-100'}`}
+              className={`px-4 py-2 font-black border-l-4 border-white transition-colors text-sm ${tempUnit === 'F' ? 'bg-white text-[#2563EB]' : 'bg-[#1E40AF] text-white hover:bg-[#1E3A8A]'}`}
             >
               °F
             </button>
