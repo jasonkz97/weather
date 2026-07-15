@@ -1,0 +1,6 @@
+{
+  "name": "Malaysia Weather Watch",
+  "description": "Check real-time weather conditions, forecasts, and official weather warnings across Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
